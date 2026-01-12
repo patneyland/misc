@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "properties": {
+    "soft_bid_low": {
+      "type": "number",
+      "description": "Lower bound of the non-binding soft bid"
+    },
+    "soft_bid_high": {
+      "type": "number",
+      "description": "Upper bound of the non-binding soft bid"
+    },
+    "scope_bullets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Scope items included in the estimate"
+    },
+    "explanation_paragraph": {
+      "type": "string",
+      "description": "Plain-language explanation of pricing assumptions and scope"
+    }
+  },
+  "required": [
+    "soft_bid_low",
+    "soft_bid_high",
+    "scope_bullets",
+    "explanation_paragraph"
+  ],
+  "additionalProperties": false
+}
